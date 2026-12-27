@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "name": "BluePatch",
+  "icon": "icon.png",
+  "executable": "bluepatch",
+  "audio_mode": "self",
+  "power_manage": "y",
+  "long_press_exit": "y"
+}
