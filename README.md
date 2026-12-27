@@ -115,7 +115,7 @@ Third-party components (DejaVu fonts, stb headers, Snowsky Disc SDK runtime libr
 
 ## Keywords
 
-FiiO Snowsky Disc, Snowsky Disc, Snowsky, FiiO, Bluetooth, absolute volume, AVRCP, BlueALSA, BlueZ, Bluetooth settings, stock firmware 2.73, third-party app, installer ZIP, MIPS32.
+FiiO Snowsky Disc, Snowsky Disc, Snowsky, FiiO, FiiO Snowsky, Bluetooth, absolute volume, AVRCP, BlueALSA, BlueZ, Bluetooth settings, audio, stock firmware 2.73, firmware 2.73, third-party app, FiiO app, Snowsky Disc apps, installer ZIP, MIPS32, embedded, Ingenic X2000.
 
 ## Links
 
